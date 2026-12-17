@@ -1,0 +1,48 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    name: Unit tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+
+  patgen:
+    name: Patterns learned by patgen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install patgen
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-binaries
+          command -v patgen
+      - name: Run the tests, with the patgen test required
+        shell: bash
+        run: |
+          python -m unittest discover -s tests -v 2>&1 | tee result.txt
+          if grep -q "skipped 'patgen is not installed'" result.txt; then
+            echo "patgen test was skipped" >&2
+            exit 1
+          fi
