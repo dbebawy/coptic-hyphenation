@@ -646,7 +646,10 @@ meaning = "future, and the plural possessive ⲛⲁ- (prototype for #15)"
 anywhere = true
 only_after = true
 followed_by = [["ⲉ", "ⲟ", "ⲁ", "ⲱ", "ⲏ"]]
-not_in = ["ⲛⲁⲟⲩⲁⲛ"]                          # ⲁⲟⲩⲁⲛ "colour"
+not_in = [
+    "ⲛⲁⲟⲩⲁⲛ",                                 # ⲁⲟⲩⲁⲛ "colour"
+    "ⲧⲉⲛⲁⲟⲩⲱⲛ",                               # ⲧⲉⲛ ⲁⲟⲩⲱⲛ "you open"
+]
 
 [[prefix]]
 text = "ⲡⲁ"
