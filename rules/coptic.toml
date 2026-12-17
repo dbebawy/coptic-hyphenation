@@ -639,3 +639,8 @@ before = 2
 before_syllable = 1
 # Units after any break.
 after = 3
+
+[[onsets]]
+pairs = ["ⲅⲅ", "ⲅⲕ", "ⲅⲭ"]
+status = "proposed"
+why = "prototype for #16, option 2"
