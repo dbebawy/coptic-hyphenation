@@ -353,11 +353,49 @@ meaning = "causative + we, before a vowel"
 anywhere = true
 only_after = true
 followed_by = ["vowel"]
+# Before a verb that begins with ⲛ + a vowel, that ⲛ is the verb's own, not
+# "we" (ϫⲓⲛⲑⲣⲉ|ⲛⲟϩⲉⲙ in Coptic SCRIPTORIUM, Isaiah 51); the rest is no stem.
+not_in = [
+    "ⲑⲣⲉⲛⲟϩⲉⲙ",
+    "ⲑⲣⲉⲛⲁϩϯ",
+    "ⲑⲣⲉⲛⲁϣⲉ",
+    "ⲑⲣⲉⲛⲁϣⲱ",
+    "ⲑⲣⲉⲛⲁϣϯ",
+    "ⲑⲣⲉⲛⲁⲛⲉ",
+    "ⲑⲣⲉⲛⲉⲥⲉ",
+    "ⲑⲣⲉⲛⲟⲩϫϧ",
+    "ⲑⲣⲉⲛⲟⲩϣⲡ",
+    "ⲑⲣⲉⲛⲟϩⲉⲃ",
+    "ⲑⲣⲉⲛⲓϥⲓ",
+    "ⲑⲣⲉⲛⲟⲓ",
+    "ⲑⲣⲉⲛⲉϩⲥⲓ",
+    "ⲑⲣⲉⲛⲉϩⲡⲓ",
+    "ⲑⲣⲉⲛⲏⲃⲓ",
+]
 
 [[prefix]]
 text = "ⲙⲁⲣⲉⲛ"
 meaning = "jussive base + we, before a vowel"
 followed_by = ["vowel"]
+# Before a verb that begins with ⲛ + a vowel, that ⲛ is the verb's own, not
+# "we" (ϫⲓⲛⲑⲣⲉ|ⲛⲟϩⲉⲙ in Coptic SCRIPTORIUM, Isaiah 51); the rest is no stem.
+not_in = [
+    "ⲙⲁⲣⲉⲛⲟϩⲉⲙ",
+    "ⲙⲁⲣⲉⲛⲁϩϯ",
+    "ⲙⲁⲣⲉⲛⲁϣⲉ",
+    "ⲙⲁⲣⲉⲛⲁϣⲱ",
+    "ⲙⲁⲣⲉⲛⲁϣϯ",
+    "ⲙⲁⲣⲉⲛⲁⲛⲉ",
+    "ⲙⲁⲣⲉⲛⲉⲥⲉ",
+    "ⲙⲁⲣⲉⲛⲟⲩϫϧ",
+    "ⲙⲁⲣⲉⲛⲟⲩϣⲡ",
+    "ⲙⲁⲣⲉⲛⲟϩⲉⲃ",
+    "ⲙⲁⲣⲉⲛⲓϥⲓ",
+    "ⲙⲁⲣⲉⲛⲟⲓ",
+    "ⲙⲁⲣⲉⲛⲉϩⲥⲓ",
+    "ⲙⲁⲣⲉⲛⲉϩⲡⲓ",
+    "ⲙⲁⲣⲉⲛⲏⲃⲓ",
+]
 
 [[prefix]]
 text = "ⲑⲣⲉⲥ"
