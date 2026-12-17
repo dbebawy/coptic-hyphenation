@@ -221,7 +221,7 @@ class Hyphenator:
                     breaks.discard(z)
                 elif z == n:
                     breaks.discard(a)
-                elif z - a == 1 and lower[a] == "ⲅ" and lower[z][:1] in "ⲅⲕⲭⲝ":
+                elif z - a == 1 and lower[a] == "ⲅ" and lower[z] in ("ⲅ", "ⲕ", "ⲭ", "ⲝ"):
                     breaks.discard(a)
                 elif a in hosts and kinds[z] != "syllable":
                     breaks.discard(z)
