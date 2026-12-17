@@ -642,10 +642,10 @@ after = 3
 
 [[prefix]]
 text = "ⲛⲁ"
-meaning = "future (prototype for #15)"
+meaning = "future, and the plural possessive ⲛⲁ- (prototype for #15)"
 anywhere = true
 only_after = true
-followed_by = [["ⲉ", "ⲟ", "ⲁ", "ⲱ", "ⲏ"]]
+followed_by = [["ⲉ", "ⲟ", "ⲁ", "ⲱ"]]
 
 [[prefix]]
 text = "ⲡⲁ"
