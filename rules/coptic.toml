@@ -639,3 +639,25 @@ before = 2
 before_syllable = 1
 # Units after any break.
 after = 3
+
+[[prefix]]
+text = "ⲛⲁ"
+meaning = "future (prototype for #15)"
+anywhere = true
+only_after = true
+followed_by = [["ⲉ", "ⲟ", "ⲁ", "ⲱ", "ⲏ"]]
+
+[[prefix]]
+text = "ⲡⲁ"
+meaning = "my (prototype for #15)"
+followed_by = [["ⲟ"], ["ⲩ"]]
+
+[[prefix]]
+text = "ⲡⲁ"
+meaning = "my (prototype for #15)"
+followed_by = [["ⲓ", "ⲓ̀"], ["ⲱ"]]
+
+[[prefix]]
+text = "ⲧⲁ"
+meaning = "my (prototype for #15)"
+followed_by = [["ⲟ"], ["ⲩ"]]
