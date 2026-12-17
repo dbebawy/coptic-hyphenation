@@ -69,19 +69,19 @@
 ⲁⲥ-ⲙⲟⲩ
 # The jinkim makes ⲉ̀ a syllable by itself.
 ⲉ̀-ⲡϣⲱⲓ
-ⲉ̀-ⲧⲫⲉ
-ⲉ̀-ⲃⲟⲗ
+ⲉ̀ⲧⲫⲉ
+ⲉ̀ⲃⲟⲗ
 ⲁϥ-ⲉ̀ⲙⲓ
 # Without its jinkim, the preposition ⲉ detaches before the article ⲡ or ⲫ,
 # but not before ⲧ or ⲑ, where ⲉⲧ-/ⲉⲑ- is the relative.
 ⲉ-ⲡϣⲱⲓ
-ⲉ-ⲫⲙⲁ
+ⲉⲫⲙⲁ
 ⲉⲑ-ⲛⲏⲟⲩ
 # The jinkim makes ϣ̀ a syllable by itself.
 ⲁϥ-ϣ̀-ⲧⲉⲙ-ϫⲓⲙⲓ
 ⲛ̀-ⲧⲉ-ⲧⲉⲛ-ϣ̀-ⲧⲉⲙ-ⲥⲁϫⲓ
 ⲉ̀-ϣ̀-ⲧⲉⲙ
-ϣ̀-ϫⲟⲙ
+ϣ̀ϫⲟⲙ
 # No piece is left without a vowel: a lone consonant joins what follows after
 # a prefix or a syllabic unit, otherwise what precedes.
 ⲡⲓ-ϣⲗⲟⲗ
@@ -98,8 +98,8 @@
 ⲁϥ-ⲓ̀ⲛⲓ
 ⲙ̀-ⲡⲉⲣ-ⲓ̀ⲛⲓ
 ⲛ̀-ⲛⲉϥ-ⲓ̀ⲃⲓ
-ⲁ̀-ⲛⲟⲕ
-ⲁ̀-ⲙⲟⲩ
+ⲁ̀ⲛⲟⲕ
+ⲁ̀ⲙⲟⲩ
 ⲡⲉϥ-ⲁ̀-ϣⲁⲓ
 ⲉⲩ-ⲁ̀-ⲛⲁ-ⲥⲧⲁ-ⲥⲓⲥ
 # On any other letter it is a plain mark.

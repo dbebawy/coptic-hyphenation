@@ -30,9 +30,9 @@ carry_a_vowel = ["ϯ"]
 [syllabic]
 # Units that are a syllable by themselves. The jinkim (U+0300) marks one: on ⲙ
 # and ⲛ a syllabic sonorant (ⲙ̀-ⲫⲣⲏϯ, ⲛ̀-ⲥⲏⲟⲩ), on ⲉ a vowel standing alone
-# (ⲉ̀-ⲡϣⲱⲓ, ⲉ̀-ⲃⲟⲗ, ⲁϥ-ⲉ̀ⲙⲓ), on ϣ a consonant with the vowel before it
+# (ⲉ̀-ⲡϣⲱⲓ, ⲉ̀ⲃⲟⲗ, ⲁϥ-ⲉ̀ⲙⲓ), on ϣ a consonant with the vowel before it
 # (ⲁϥ-ϣ̀-ⲧⲉⲙ-ϫⲓⲙⲓ). ⲉ̀ and ϣ̀ added 2026-11-20, ⲓ̀ and ⲁ̀ 2026-11-22 (ⲁϥ-ⲓ̀ⲛⲓ,
-# ⲡⲉϥ-ⲁ̀-ϣⲁⲓ, ⲁ̀-ⲛⲟⲕ). A break may fall on either side of one, even when that
+# ⲡⲉϥ-ⲁ̀-ϣⲁⲓ, ⲁ̀ⲛⲟⲕ). A break may fall on either side of one, even when that
 # leaves one unit before the break. On any other letter the jinkim is a plain
 # mark (decided 2026-11-22): ⲙⲱⲩ̀-ⲥⲏⲥ, ⲥ̀ⲛⲟⲩϯ. On an article, see [articles].
 units = ["ⲙ̀", "ⲛ̀", "ⲉ̀", "ϣ̀", "ⲓ̀", "ⲁ̀"]
