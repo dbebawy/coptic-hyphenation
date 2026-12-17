@@ -645,19 +645,16 @@ text = "ⲛⲁ"
 meaning = "future, and the plural possessive ⲛⲁ- (prototype for #15)"
 anywhere = true
 only_after = true
-followed_by = [["ⲉ", "ⲟ", "ⲁ", "ⲱ"]]
+followed_by = [["ⲉ", "ⲟ", "ⲁ", "ⲱ", "ⲏ"]]
+not_in = ["ⲛⲁⲟⲩⲁⲛ"]                          # ⲁⲟⲩⲁⲛ "colour"
 
 [[prefix]]
 text = "ⲡⲁ"
 meaning = "my (prototype for #15)"
 followed_by = [["ⲟ"], ["ⲩ"]]
+not_in = ["ⲡⲁⲟⲩⲁⲛ"]                          # ⲁⲟⲩⲁⲛ "colour"
 
 [[prefix]]
 text = "ⲡⲁ"
-meaning = "my (prototype for #15)"
-followed_by = [["ⲓ", "ⲓ̀"], ["ⲱ"]]
-
-[[prefix]]
-text = "ⲧⲁ"
-meaning = "my (prototype for #15)"
-followed_by = [["ⲟ"], ["ⲩ"]]
+meaning = "my, before ⲓⲱⲧ only: ⲡⲁⲓⲱⲛϧ is ⲡⲁⲓ ⲱⲛϧ \"this life\" (prototype for #15)"
+followed_by = [["ⲓ", "ⲓ̀"], ["ⲱ"], ["ⲧ"]]
