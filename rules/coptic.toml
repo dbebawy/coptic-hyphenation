@@ -632,6 +632,8 @@ letters = ["ⲙ", "ⲛ"]
 allowed = false
 
 [minimums]
+# Words shorter than this many units never break (#14).
+word = 5
 # Counted in units, not code points: ⲛ̀ counts as one.
 # Units before a break made by the onset rule.
 before = 2

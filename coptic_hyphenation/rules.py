@@ -35,6 +35,7 @@ class Rules:
     min_before: int
     min_before_syllable: int
     min_after: int
+    min_word: int = 0
 
 
 def _slot(value) -> Slot:
@@ -82,4 +83,5 @@ def load(path: Path = DEFAULT_RULES) -> Rules:
         min_before=minimums["before"],
         min_before_syllable=minimums["before_syllable"],
         min_after=minimums["after"],
+        min_word=minimums.get("word", 0),
     )

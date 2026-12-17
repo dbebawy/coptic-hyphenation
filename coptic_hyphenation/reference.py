@@ -111,6 +111,8 @@ class Hyphenator:
     def unit_breaks(self, us: list[str]) -> set[int]:
         r = self.rules
         n = len(us)
+        if n < r.min_word:
+            return set()
         lower = [u.lower() for u in us]
         kinds = [self.kind(u) for u in us]
 

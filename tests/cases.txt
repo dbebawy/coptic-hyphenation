@@ -267,3 +267,8 @@
 ϭⲓⲙ-ⲕⲁϩ
 ϣⲁ-ⲧⲉϥ-ⲥⲟⲧ-ⲧⲉⲛ
 ⲛⲁ-ⲥⲩⲛ-ⲅⲉ-ⲛⲏⲥ
+
+# A word shorter than five units never breaks (#14).
+ϯⲛⲟⲩ
+ⲙ̀ⲙⲟϥ
+ⲉ̀ⲃⲟⲗ
